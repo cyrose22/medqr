@@ -1,0 +1,522 @@
+
+/* SHARED PAGE LAYOUT */
+
+.pi-page {
+  min-width: 0;
+}
+
+.pi-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.pi-heading h2 {
+  margin: 7px 0;
+  color: #20332a;
+  font-size: 23px;
+}
+
+.pi-heading .pd-page-description {
+  margin: 0;
+}
+
+.pi-refresh-button {
+  flex-shrink: 0;
+  padding: 9px 14px;
+  border: 1px solid #dce8df;
+  border-radius: 8px;
+  background: #fff;
+  color: #168454;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pi-refresh-button:hover {
+  background: #f0f8f2;
+}
+
+.pi-refresh-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* HISTORY */
+
+.pi-history-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 20px;
+  margin-bottom: 18px;
+  border: 1px solid #e8eee9;
+  border-radius: 10px;
+  background: #fbfdfb;
+}
+
+.pi-history-summary div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pi-history-summary div span,
+.pi-inventory-stats div span {
+  color: #89968e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.pi-history-summary div strong {
+  color: #20332a;
+  font-size: 22px;
+}
+
+.pi-history-summary p {
+  margin: 0;
+  color: #89968e;
+  font-size: 11px;
+  text-align: right;
+}
+
+.pi-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 460px;
+  padding: 0 13px;
+  margin-bottom: 18px;
+  border: 1px solid #e4ebe6;
+  border-radius: 9px;
+  background: #fff;
+  color: #89968e;
+}
+
+.pi-search > span {
+  font-size: 20px;
+}
+
+.pi-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #20332a;
+  font-size: 12px;
+}
+
+.pi-search input::placeholder {
+  color: #a0aaa4;
+}
+
+.pi-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #edf1ee;
+  border-radius: 10px;
+}
+
+.pi-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.pi-table th {
+  padding: 13px 15px;
+  background: #f8faf8;
+  color: #89968e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.pi-table td {
+  padding: 15px;
+  border-top: 1px solid #edf1ee;
+  color: #68766d;
+  font-size: 11px;
+  vertical-align: middle;
+}
+
+.pi-table td strong {
+  display: block;
+  color: #20332a;
+  font-size: 11px;
+}
+
+.pi-table-note {
+  display: block;
+  max-width: 180px;
+  margin-top: 5px;
+  color: #89968e;
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+
+.pi-quantity {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #e9f5ed;
+  color: #168454;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.pi-table-footnote {
+  margin: 12px 0 0;
+  color: #89968e;
+  font-size: 10px;
+}
+
+/* LOADING, EMPTY AND ERROR STATES */
+
+.pi-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+  padding: 28px 18px;
+  text-align: center;
+}
+
+.pi-state h3 {
+  margin: 13px 0 5px;
+  color: #20332a;
+  font-size: 14px;
+}
+
+.pi-state p {
+  max-width: 380px;
+  margin: 0;
+  color: #89968e;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.pi-state-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 14px;
+  background: #edf6ef;
+  color: #168454;
+  font-size: 23px;
+}
+
+.pi-error {
+  padding: 15px 17px;
+  margin-bottom: 18px;
+  border: 1px solid #f0cccc;
+  border-radius: 9px;
+  background: #fff7f7;
+  color: #a52b2b;
+}
+
+.pi-error strong {
+  font-size: 12px;
+}
+
+.pi-error p {
+  margin: 6px 0 10px;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.pi-error button {
+  padding: 7px 11px;
+  border: 1px solid #e7b6b6;
+  border-radius: 7px;
+  background: #fff;
+  color: #a52b2b;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+/* REPORTS */
+
+.pi-period-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 13px;
+  color: #89968e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+
+.pi-period-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #168454;
+}
+
+.pi-report-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.pi-report-stats .pd-stat-card {
+  min-width: 0;
+}
+
+.pi-report-stats .pd-stat-number {
+  overflow-wrap: anywhere;
+}
+
+.pi-report-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 1fr);
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.pi-chart-panel,
+.pi-top-medicines,
+.pi-inventory-panel {
+  min-width: 0;
+}
+
+.pi-section-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.pi-section-heading h3 {
+  margin: 0;
+  color: #20332a;
+  font-size: 14px;
+}
+
+.pi-section-heading p {
+  margin: 6px 0 0;
+  color: #89968e;
+  font-size: 10px;
+}
+
+.pi-chart-empty {
+  display: grid;
+  min-height: 180px;
+  place-items: center;
+  padding: 20px;
+  color: #89968e;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* DAILY BAR CHART */
+
+.pi-daily-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  min-height: 220px;
+  padding: 8px 2px 0;
+  overflow-x: auto;
+}
+
+.pi-chart-column {
+  display: flex;
+  flex: 1 0 34px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  height: 210px;
+  min-width: 34px;
+}
+
+.pi-chart-column > strong {
+  color: #68766d;
+  font-size: 9px;
+}
+
+.pi-chart-bar-area {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  height: 145px;
+  border-bottom: 1px solid #e8eee9;
+}
+
+.pi-chart-bar {
+  width: min(24px, 75%);
+  min-height: 0;
+  border-radius: 5px 5px 0 0;
+  background: #269866;
+  transition: height 0.25s ease;
+}
+
+.pi-chart-column > span {
+  color: #89968e;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+/* TOP MEDICINES */
+
+.pi-medicine-ranking {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+
+.pi-medicine-rank-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.pi-medicine-rank-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.pi-medicine-rank-heading strong {
+  color: #20332a;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.pi-medicine-rank-heading > span {
+  flex-shrink: 0;
+  color: #68766d;
+  font-size: 10px;
+}
+
+.pi-rank-number {
+  display: grid;
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 7px;
+  background: #edf6ef;
+  color: #168454;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.pi-progress-track {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #edf1ee;
+}
+
+.pi-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: #269866;
+  transition: width 0.25s ease;
+}
+
+/* INVENTORY OVERVIEW */
+
+.pi-inventory-panel {
+  margin-bottom: 18px;
+}
+
+.pi-inventory-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.pi-inventory-stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 16px;
+  border: 1px solid #edf1ee;
+  border-radius: 9px;
+  background: #fbfdfb;
+}
+
+.pi-inventory-stats div strong {
+  color: #20332a;
+  font-size: 22px;
+}
+
+.pi-inventory-note {
+  margin: 13px 0 0;
+  color: #89968e;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .pi-report-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pi-report-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .pi-heading {
+    flex-direction: column;
+  }
+
+  .pi-refresh-button {
+    align-self: flex-start;
+  }
+
+  .pi-history-summary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pi-history-summary p {
+    text-align: left;
+  }
+
+  .pi-report-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .pi-inventory-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .pi-daily-chart {
+    justify-content: flex-start;
+  }
+
+  .pi-chart-column {
+    flex: 0 0 38px;
+  }
+}

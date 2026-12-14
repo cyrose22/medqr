@@ -1,0 +1,272 @@
+
+.doctor-register-page {
+  min-height: 100vh;
+  background: #f7faf8;
+  color: #20332a;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.doctor-register-header {
+  height: 75px;
+  padding: 0 7%;
+  background: white;
+  border-bottom: 1px solid #e8eee9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #829087;
+}
+
+.doctor-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: none;
+  color: #20332a;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.doctor-brand-icon {
+  width: 38px;
+  height: 38px;
+  background: #168454;
+  color: white;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.doctor-register-header button:not(.doctor-brand) {
+  border: none;
+  background: none;
+  color: #168454;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Main Content */
+.doctor-register-main {
+  max-width: 760px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.doctor-register-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.doctor-register-tag {
+  display: inline-block;
+  color: #168454;
+  background: #e8f5ed;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.doctor-register-heading h1 {
+  font-size: 28px;
+  margin: 20px 0 10px;
+}
+
+.doctor-register-heading p {
+  font-size: 13px;
+  color: #829087;
+  line-height: 1.7;
+}
+
+/* Registration Card */
+.doctor-register-card {
+  background: white;
+  border: 1px solid #e5ece7;
+  border-radius: 13px;
+  padding: 30px;
+}
+
+.doctor-register-card h2 {
+  font-size: 18px;
+  margin: 0 0 7px;
+}
+
+.doctor-register-card > p {
+  font-size: 12px;
+  color: #89968e;
+  margin-bottom: 25px;
+}
+
+.doctor-section-title {
+  margin-top: 28px !important;
+  padding-top: 22px;
+  border-top: 1px solid #edf1ee;
+}
+
+/* Form Fields */
+.doctor-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 18px;
+  flex: 1;
+  min-width: 0;
+}
+
+.doctor-form-group label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #52645a;
+}
+
+.doctor-form-group input,
+.doctor-form-group select,
+.doctor-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #dfe8e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 12px;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: #52645a;
+}
+
+.doctor-form-group textarea {
+  resize: vertical;
+  min-height: 85px;
+}
+
+.doctor-form-group input:focus,
+.doctor-form-group select:focus,
+.doctor-form-group textarea:focus {
+  border-color: #168454;
+  box-shadow: 0 0 0 3px #16845415;
+}
+
+.doctor-form-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* Error */
+.doctor-form-error {
+  background: #fff0f0;
+  color: #c0392b;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+/* Terms */
+.doctor-terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #75837a;
+  margin: 8px 0 22px;
+  cursor: pointer;
+}
+
+.doctor-terms input {
+  margin-top: 2px;
+  accent-color: #168454;
+}
+
+/* Submit Button */
+.doctor-submit-button {
+  width: fit-content;
+  min-width: 250px;
+  margin: 8px auto 0;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #168454;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  transition: all 0.2s ease;
+}
+
+.doctor-submit-button:hover {
+  background: #116d43;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(22, 132, 84, 0.18);
+}
+
+.doctor-submit-button:active {
+  transform: translateY(0);
+}
+
+/* Sign In */
+.doctor-register-bottom {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 12px;
+  color: #89968e;
+}
+
+.doctor-register-bottom button {
+  background: none;
+  border: none;
+  color: #168454;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Security Note */
+.doctor-security-note {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 11px;
+  color: #89968e;
+}
+
+.doctor-security-note span {
+  color: #168454;
+  font-weight: bold;
+  margin-right: 6px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .doctor-register-header {
+    padding: 0 18px;
+  }
+
+  .doctor-register-main {
+    padding: 30px 15px;
+  }
+
+  .doctor-register-card {
+    padding: 22px 17px;
+  }
+
+  .doctor-form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .doctor-register-heading h1 {
+    font-size: 23px;
+  }
+
+  .doctor-submit-button {
+    width: 100%;
+  }
+}
